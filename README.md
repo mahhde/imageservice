@@ -1,4 +1,4 @@
-# AzureLearn
+# ehime-it-events
 
 ConnpassやmeetupのURLから参加者の名札を印刷できます。  
 スマートフォンは横持ちでどうぞ。
